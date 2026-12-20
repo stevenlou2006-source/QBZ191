@@ -41,7 +41,7 @@
 | 依赖 | 说明 |
 |---|---|
 | BepInEx 5.4.x | 必需 |
-| [REPOLib](https://thunderstore.io/c/repo/p/Zehs/REPOLib/) **4.3.0** | 必需（加载 `.repobundle` 并注册物品）|
+| [REPOLib](https://thunderstore.io/c/repo/p/Zehs/REPOLib/) **4.5.1** | 必需（加载 `.repobundle` 并注册物品）|
 
 ---
 
@@ -63,6 +63,21 @@ QBZ191.dll
 
 > 反馈问题请附上 `BepInEx/LogOutput.log` 里含 `QBZ-191` 的行。
 
+## 模型来源与许可证
+
+本模组使用的枪械模型：
+
+| 项 | 内容 |
+|---|---|
+| 模型 | **QBZ191** |
+| 作者 | **会飞的购物清单 (flyinglist1)** |
+| 模型页面 | https://sketchfab.com/3d-models/qbz191-ccdbe1834e0f49ff9a371b9f51190208 |
+| 作者主页 | https://sketchfab.com/flyinglist1 |
+| 许可证 | **Creative Commons Attribution 4.0 (CC BY 4.0)** |
+
+> 依据 CC BY 4.0，使用本模型需**注明作者与原链接**；允许商用与修改，无需额外授权。
+>
+> 本模组对模型做了修改：枪身改用纯色材质（未使用模型自带贴图）、枪声音效烘焙进 bundle、按 REPO 枪械结构重建碰撞与瞄准点。修改者：cn_xc。
 <!-- donate-start -->
 ## 支持作者 / Support
 

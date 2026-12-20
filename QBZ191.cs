@@ -18,7 +18,7 @@ namespace QBZ191
     /// 枪声已经烘焙进 QBZ191.repobundle（4.00 秒 / 48kHz / 双声道），插件不再处理声音。
     /// 只影响名字里带 QBZ191 的物品。
     /// </summary>
-    [BepInPlugin("cn_xc.QBZ191", "QBZ-191", "0.1.6")]
+    [BepInPlugin("cn_xc.QBZ191", "QBZ-191", "0.1.7")]
     public class Plugin : BaseUnityPlugin
     {
         private Harmony _harmony;
